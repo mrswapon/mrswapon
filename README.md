@@ -1,163 +1,266 @@
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0020,50:4b0e4f,100:2d0838&height=200&section=header&text=Md.%20Swapon%20Mia&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Cross-Platform%20Mobile%20Engineer&descAlignY=58&descColor=ffffff&animation=fadeIn" width="100%"/>
+# Md. Swapon Mia | Flutter Developer
+
+<!-- ═══════════════ PREMIUM ANIMATED HEADER ═══════════════ -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0015,30:310044,60:6a1b9a,100:16002b&height=230&section=header&text=Md.%20Swapon%20Mia&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Cross-Platform%20Mobile%20Engineer&descAlignY=58&descSize=17&descColor=e6ccff&animation=fadeIn" width="100%"/>
+
+<!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
+
 <div align="center">
-  
-<!-- Typing Animation -->
+
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=4b0e4f&center=true&vCenter=true&width=700&lines=Flutter+Developer+%7C+2.5%2B+Years+Experience;7%2B+Live+Apps+on+App+Store+%27+Play+Store;Clean+Architecture+%7C+Riverpod+%7C+Bloc+%7C+GetX;Firebase+%7C+Socket.IO+%7C+WebRTC+Expert;Available+for+Remote+%26+On-site+Roles+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=B76EFF&center=true&vCenter=true&width=750&height=60&lines=Flutter+Developer+%7C+3%2B+Years+Experience;10%2B+Live+Apps+%7C+iOS+%26+Android;Building+Beautiful+%26+Scalable+Mobile+Apps;Clean+Architecture+%7C+MVVM+%7C+SOLID;Firebase+%7C+Socket.IO+%7C+WebRTC;Turning+Ideas+Into+Production+Ready+Apps+%F0%9F%9A%80" alt="Typing Animation"/>
 </a>
 
-<div align="left">
+<br/>
 
----
+<img src="https://img.shields.io/badge/Experience-3%2B%20Years-B76EFF?style=for-the-badge&labelColor=1a0020"/>
+<img src="https://img.shields.io/badge/Live%20Apps-10%2B-9B59B6?style=for-the-badge&labelColor=1a0020"/>
+<img src="https://img.shields.io/badge/Platform-iOS%20%26%20Android-8E44AD?style=for-the-badge&labelColor=1a0020"/>
+
+</div>
+
+<!-- ═══════════════ SECTION DIVIDER ═══════════════ -->
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0020,50:9b4dca,100:1a0020&height=2&section=header" width="85%"/>
+</p>
 
 ## 🧑‍💼 Professional Summary
 
-<br clear="right"/>
+> **Flutter Developer** with **3+ years of experience** building and shipping production-ready cross-platform mobile applications for iOS and Android. Successfully contributed to **10+ live applications** published on the Apple App Store and Google Play Store. Skilled in **Clean Architecture, MVVM, SOLID principles, Riverpod, GetX, Bloc, REST APIs, Firebase, Socket.IO, WebRTC**, and payment gateway integrations including **Stripe, RevenueCat, and Amar Pay**. Experienced in developing scalable applications, real-time communication systems, and high-quality mobile experiences. Available for remote and on-site opportunities.
 
-> **Flutter Developer** with **2.5+ years** of experience building and shipping production-ready cross-platform mobile apps for iOS and Android. Delivered **7+ live apps** on the App Store and Google Play Store. Skilled in **Clean Architecture**, **Riverpod/GetX/Bloc**, **REST APIs**, **Firebase**, **Socket.IO**, **WebRTC**, and payment gateways (**Stripe**, **RevenueCat**, **Amar Pay**). Available immediately for **remote or on-site roles**.
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0020,50:9b4dca,100:1a0020&height=2&section=header" width="85%"/>
+</p>
 
----
+## 👨‍💻 About Me
 
-### 👨‍💻 About Me
-
-- 🔭 Currently working on **Restaurant Service App**
-- 💼 2.5+ years of experience in **Flutter Mobile App Development**
-- 🌱 Building scalable apps using **Clean Architecture, MVVM & REST APIs**
+- 🔭 Currently working on **Flutter Mobile Applications**
+- 💼 **3+ years of experience** in Flutter Mobile App Development
+- 🚀 Contributed to **10+ live applications** on App Store & Google Play
+- 🌱 Building scalable apps using **Clean Architecture, MVVM & SOLID**
 - 📱 Skilled in **Flutter, Dart, Firebase (Auth, Firestore, FCM)**
-- 🧠 Strong knowledge of **State Management (Bloc, Provider, GetX, Riverpod)**
-- 🌐 Familiar with **Backend Integration & API Handling**
-- 💻 Also experienced in **HTML, CSS & Java**
-- 🛠️ Tools I use: **Git, GitHub, Android Studio, VS Code**
+- 🧠 Experienced in **State Management (Bloc, Provider, GetX, Riverpod)**
+- 🌐 Experienced in **REST API Integration, Socket.IO & WebRTC**
+- 💳 Payment Integration: **Stripe, RevenueCat, Pay Fast & Amar Pay**
+- 🛠️ Tools: **Git, GitHub, Android Studio, VS Code, Xcode, Postman**
 - 💡 Interested in **Mobile App Development, System Design & Scalable Solutions**
 - 💬 Ask me about **Dart, Flutter, App Architecture, Firebase & UI/UX**
-- 📫 Reach me at **mrswapon15@gmail.com**
+- 📫 Reach me at **[mrswapon15@gmail.com](mailto:mrswapon15@gmail.com)**
 - ⚡ Fun fact: *I believe coding becomes easy when you enjoy the process 😄*
 
----
-
-### 🚀 My Projects
-
-- 🚶‍♂️ [Walkie | iOS – App Store](https://apps.apple.com/us/app/walkie/id6743860647)  
-  **Tech Stack:** Flutter, Firebase, Socket.IO  
-Walkie is a social fitness app that helps you connect, chat, and exercise with nearby people who share your interests, featuring location-based discovery, privacy controls, and premium plans for extended reach.
-
-- 🔍 [Guide Gadget | iOS – App Store](https://apps.apple.com/us/app/guide-gadget/id6741350291) | [Android – Play Store](https://play.google.com/store/apps/details?id=com.guidegadget.app)  
-  **Tech Stack:** Flutter, Dart, RESTful API  
-Guide Gadget is an all-in-one operations management platform for tour and charter companies that streamlines equipment, fleet, and employee tracking—with customizable checklists, maintenance logs, compliance reminders, and incident reporting—to ensure safety, accountability, and seamless record-keeping in one secure place.
-
-- ❤️ [Ndolo Dating App | Android – Play Store](https://play.google.com/store/apps/details?id=com.ndolo.ndolo_dating)  
-  **Tech Stack:** Flutter, Firebase Auth, Firestore, Push Notifications  
-Ndolomeet is a culturally-rooted African dating app—made by Africans, for Africans—that combines intelligent matching, real-time notifications, and secure authentication to help singles in Cameroon, across the continent, and in the diaspora find love grounded in shared values, tradition, and authentic connection.
-
-- 🎣 [Perfect Catch | Android – Play Store](https://play.google.com/store/apps/details?id=com.vaine.perfectcatch)  
-  **Tech Stack:** Flutter, Socket.IO, WebRTC, Firebase  
-Perfect Catch is a feature-rich dating app with real-time chat and live video calling, using smart matching to help you easily find meaningful connections—whether for love, friendship, or casual chat—with like-minded people nearby.
-
-- 🧺 [Fouta | iOS – App Store](https://apps.apple.com/us/app/fouta/id6749207732)  
-  **Tech Stack:** Flutter, Firebase, REST API  
-  Fouta is a community-driven platform dedicated to uplifting the Black community by fostering connection, supporting economic empowerment, and creating growth opportunities.
-
-- 💄 [TNP Beauty | iOS – App Store](https://apps.apple.com/us/app/the-noire-places/id6761523428) | [Android – Play Store](https://play.google.com/store/apps/details?id=com.annadat.tnp)  
-  **Tech Stack:** Flutter, Firebase, REST API  
-TNP Beauty is an all-in-one platform for the Afro diaspora that seamlessly connects users with at-home beauty services and authentic hair, skin, and beauty products from verified local and international vendors.
-
-- 🎉 [Presentini | iOS – App Store](https://apps.apple.com/us/app/presentini/id6770782530) | [Android – Play Store](https://play.google.com/store/apps/details?id=com.savvymyles.involved.involved)  
-  **Tech Stack:** Flutter, Firebase, REST API  
-  Presentini is a city discovery platform that helps users find the best local events, exclusive specials, and unforgettable experiences. Whether you're a resident or a visitor, Presentini makes it easy to explore what's happening nearby and discover memorable moments wherever you are.
-
-- 💼 [HireHub JA | iOS – App Store](https://apps.apple.com/us/app/hirehub-ja/id6768231702) | [Android – Play Store](https://play.google.com/store/apps/details?id=com.hirehubja.app)  
-  **Tech Stack:** Flutter, Firebase, REST API, Push Notifications  
-  HireHub JA is a modern job search and hiring platform built for the Jamaican market. It connects job seekers with employers through a fast, intuitive, and reliable experience, featuring job discovery, employer recruitment, user profiles, job applications, and real-time notifications to streamline the hiring process.
-  
-- 📂 [All Projects](https://github.com/mrswapon?tab=repositories)
-
----
-
----
-
-### 📄 Resume & Portfolio
-
-<p align="left">
-  🌍 <a href="https://mrswapon.vercel.app/" target="_blank">
-  Visit My Portfolio</a>
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0020,50:9b4dca,100:1a0020&height=2&section=header" width="85%"/>
 </p>
 
-<p align="left">
-  📑 <a href="https://drive.google.com/file/d/1gecwXFXZ7INZKKw6NWBl6nlPwRcIR4Li/view?usp=sharing" target="_blank">
-  View My Resume</a>
-</p>
+## 🚀 My Projects
 
----
+**1. 🚶‍♂️ Walkie | iOS – App Store**
 
-### 🌐 Connect with Me
+[Download on App Store](https://apps.apple.com/us/app/walkie/id6743860647)
+
+**Tech Stack:** Flutter, Firebase, Socket.IO
+
+Walkie is a social fitness app that helps users connect, chat, and exercise with nearby people who share their interests, featuring location-based discovery, privacy controls, and premium plans.
+
+**2. 🔍 Guide Gadget | iOS & Android**
+
+[App Store](https://apps.apple.com/us/app/guide-gadget/id6741350291) | [Google Play](https://play.google.com/store/apps/details?id=com.guidegadget.app)
+
+**Tech Stack:** Flutter, Dart, RESTful API
+
+An operations management platform for tour and charter companies that streamlines equipment, fleet, and employee tracking through customizable checklists, maintenance logs, compliance reminders, and incident reporting.
+
+**3. ❤️ Ndolo Dating App | Android**
+
+[Google Play](https://play.google.com/store/apps/details?id=com.ndolo.ndolo_dating)
+
+**Tech Stack:** Flutter, Firebase Auth, Firestore, Push Notifications
+
+A culturally rooted African dating app that combines intelligent matching, real-time notifications, and secure authentication to help singles build meaningful connections.
+
+**4. 🎣 Perfect Catch | Android**
+
+[Google Play](https://play.google.com/store/apps/details?id=com.vaine.perfectcatch)
+
+**Tech Stack:** Flutter, Socket.IO, WebRTC, Firebase
+
+A feature-rich dating app with real-time chat and live video calling, using smart matching to help users find meaningful connections.
+
+**5. 🧺 Fouta | iOS – App Store**
+
+[Download on App Store](https://apps.apple.com/us/app/fouta/id6749207732)
+
+**Tech Stack:** Flutter, Firebase, REST API
+
+A community-driven platform dedicated to uplifting the Black community by fostering connection, supporting economic empowerment, and creating growth opportunities.
+
+**6. 💄 TNP Beauty | iOS & Android**
+
+[App Store](https://apps.apple.com/us/app/the-noire-places/id6761523428) | [Google Play](https://play.google.com/store/apps/details?id=com.annadat.tnp)
+
+**Tech Stack:** Flutter, Firebase, REST API
+
+An all-in-one platform connecting users with at-home beauty services and authentic hair, skin, and beauty products from verified vendors.
+
+**7. 🎉 Presentini | iOS & Android**
+
+[App Store](https://apps.apple.com/us/app/presentini/id6770782530) | [Google Play](https://play.google.com/store/apps/details?id=com.savvymyles.involved.involved)
+
+**Tech Stack:** Flutter, Firebase, REST API
+
+A city discovery platform helping users explore local events, exclusive specials, and unforgettable experiences.
+
+**8. 💼 HireHub JA | iOS & Android**
+
+[App Store](https://apps.apple.com/us/app/hirehubja/id6768231702) | [Google Play](https://play.google.com/store/apps/details?id=com.hirehubja.app)
+
+**Tech Stack:** Flutter, Firebase, REST API, Push Notifications
+
+A modern job search and hiring platform for the Jamaican market, connecting job seekers with employers through job discovery, recruitment, applications, and real-time notifications.
+
+**9. 🚗 Endz Ride | iOS & Android**
+
+[App Store](https://apps.apple.com/us/app/endz-ride/id6758326183) | [Google Play](https://play.google.com/store/apps/details?id=com.endzzz.ride.app)
+
+**Tech Stack:** Flutter, REST API, Location Services
+
+A ride-sharing platform featuring real-time location tracking and driver-rider matching to help users find convenient transportation.
+
+**10. 🌍 A dedo | Android**
+
+[Google Play](https://play.google.com/store/apps/details?id=com.maurojesus.adedo)
+
+**Tech Stack:** Flutter, REST API, Maps & Navigation
+
+A shared mobility platform that connects people traveling to the same destination, helping them share empty seats, split travel costs, and reduce their carbon footprint.
 
 <p align="center">
+<a href="https://github.com/mrswapon?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20All%20Projects-GitHub-B76EFF?style=for-the-badge&logo=github&logoColor=white&labelColor=1a0020"/>
+</a>
+</p>
 
-<a href="https://www.linkedin.com/in/mrswapon/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0020,50:9b4dca,100:1a0020&height=2&section=header" width="85%"/>
+</p>
+
+## 📄 Resume & Portfolio
+
+<div align="center">
+
+<a href="https://mrswapon.vercel.app/">
+<img src="https://img.shields.io/badge/🌍_Visit_My_Portfolio-8E44AD?style=for-the-badge&labelColor=1a0020"/>
 </a>
 
-<a href="https://twitter.com/shahnowaz.swapon" target="_blank">
-  <img src="https://skillicons.dev/icons?i=twitter" height="45" />
+<a href="https://drive.google.com/file/d/1QpB2Y_k7X0Tka8DatXBB9Vk3y7FuxcPS/view?usp=sharing">
+<img src="https://img.shields.io/badge/📄_View_My_Resume-B76EFF?style=for-the-badge&labelColor=1a0020"/>
 </a>
 
-<a href="https://facebook.com/shahnowaz.swapon" target="_blank">
-  <img src="https://img.icons8.com/color/48/facebook-new.png" height="45" alt="facebook"/>
-</a>
+</div>
 
-<a href="https://instagram.com/shahnowaz_swapon" target="_blank">
-  <img src="https://skillicons.dev/icons?i=instagram" height="45" />
-</a>
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0020,50:9b4dca,100:1a0020&height=2&section=header" width="85%"/>
+</p>
 
+## 🌐 Connect with Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/mrswapon/">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://twitter.com/shahnowaz.swapon">
+<img src="https://skillicons.dev/icons?i=twitter" height="45" alt="Twitter"/>
+</a>
+&nbsp;
+<a href="https://facebook.com/shahnowaz.swapon">
+<img src="https://img.icons8.com/color/48/facebook-new.png" height="45" alt="Facebook"/>
+</a>
+&nbsp;
+<a href="https://instagram.com/shahnowaz_swapon">
+<img src="https://skillicons.dev/icons?i=instagram" height="45" alt="Instagram"/>
+</a>
+&nbsp;
 <a href="mailto:mrswapon15@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="45" />
+<img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Email"/>
 </a>
 
-</p>
-
----
-
-### 🛠️ Languages & Tools
+</div>
 
 <p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0020,50:9b4dca,100:1a0020&height=2&section=header" width="85%"/>
+</p>
 
-<!-- Mobile Development -->
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase" />
+## 🛠️ Languages & Tools
 
-<br/>
+<div align="center">
 
-<!-- Programming & Web -->
-<img src="https://skillicons.dev/icons?i=java,js,html,css" />
+**Mobile Development**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark"/>
 
-<!-- Tools & Platforms -->
-<img src="https://skillicons.dev/icons?i=git,github,figma,androidstudio,vscode,postman" />
+<br/><br/>
 
-<br/>
+**Programming & Web**
 
-<!-- Additional Tools -->
-<img src="https://skillicons.dev/icons?i=apple" title="Xcode" height="48"/>
+<img src="https://skillicons.dev/icons?i=java,js,html,css&theme=dark"/>
+
+<br/><br/>
+
+**Development Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,figma,androidstudio,vscode,postman,apple&theme=dark"/>
+
+<br/><br/>
+
 <img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
 <img src="https://img.shields.io/badge/Asana-F06A6A?style=for-the-badge&logo=asana&logoColor=white"/>
 
-</p>
----
-
-### 📊 GitHub Stats
+</div>
 
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mrswapon&theme=tokyonight" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0020,50:9b4dca,100:1a0020&height=2&section=header" width="85%"/>
 </p>
----
 
-### 🎯 Goals (2026)
+## 📊 GitHub Stats
 
-- 🚀 Become a **Senior Flutter Developer**
-- 📱 Build scalable production apps
-- 🌍 Work with international clients
-- 💼 Improve problem-solving & system design skills
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0020,50:4b0e4f,100:2d0838&height=120&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mrswapon&theme=tokyonight" width="95%"/>
 
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=mrswapon&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0015&title_color=B76EFF&icon_color=B76EFF&text_color=E6CCFF" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrswapon&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0015&title_color=B76EFF&text_color=E6CCFF" height="170"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=mrswapon&theme=tokyonight&hide_border=true&background=0D0015&ring=B76EFF&fire=B76EFF&currStreakLabel=B76EFF" width="95%"/>
+
+</div>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0020,50:9b4dca,100:1a0020&height=2&section=header" width="85%"/>
+</p>
+
+## 🎯 Goals (2026)
+
+- 🚀 Grow into a **Senior Flutter Developer**
+- 📱 Build scalable, high-performance production applications
+- 🌍 Work with international clients and development teams
+- 💼 Improve problem-solving and system design skills
+- 🧠 Expand knowledge of native Android (Kotlin) and iOS (Swift) development
+
+<!-- ═══════════════ PREMIUM ANIMATED FOOTER ═══════════════ -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002b,40:4b0e4f,75:8e44ad,100:0d0015&height=160&section=footer&animation=fadeIn" width="100%"/>
+
+<div align="center">
+
+<sub>✨ Designed with passion by Md. Swapon Mia | Flutter Developer</sub>
+
+</div>
